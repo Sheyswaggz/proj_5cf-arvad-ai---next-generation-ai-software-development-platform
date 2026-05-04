@@ -1,0 +1,2 @@
+# proj_5cf-arvad-ai---next-generation-ai-software-development-platform
+Arvad AI is an AI-powered software development platform that represents the next evolution beyond tools like Copilot, Cursor, and Devin. It climbs the abstraction stack further by enabling developers to express intent at a higher level while the platform autonomously handles code generation, project scaffolding, debugging, and deployment — all with
